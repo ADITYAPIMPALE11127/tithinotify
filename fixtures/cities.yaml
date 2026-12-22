@@ -1,0 +1,17 @@
+cities:
+  pune:
+    name: Pune
+    lat: 18.5204
+    lon: 73.8567
+  mumbai:
+    name: Mumbai
+    lat: 19.0760
+    lon: 72.8777
+  nashik:
+    name: Nashik
+    lat: 19.9975
+    lon: 73.7898
+  delhi:
+    name: Delhi
+    lat: 28.6139
+    lon: 77.2090

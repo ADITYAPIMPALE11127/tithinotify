@@ -1,0 +1,2907 @@
+{
+  "cities": {
+    "delhi": {
+      "festivals": [
+        {
+          "base_observance": "shivaratri",
+          "date": "2027-03-06",
+          "day_offset": 0,
+          "key": "maha_shivaratri"
+        },
+        {
+          "base_observance": "purnima",
+          "date": "2027-03-21",
+          "day_offset": 0,
+          "key": "holika_dahan"
+        },
+        {
+          "base_observance": "purnima",
+          "date": "2027-03-22",
+          "day_offset": 1,
+          "key": "holi_dhulivandan"
+        },
+        {
+          "base_observance": "shukla_pratipada",
+          "date": "2027-04-07",
+          "day_offset": 0,
+          "key": "gudi_padwa"
+        },
+        {
+          "base_observance": "purnima",
+          "date": "2027-08-17",
+          "day_offset": 0,
+          "key": "narali_purnima"
+        },
+        {
+          "base_observance": "krishna_ashtami",
+          "date": "2027-08-25",
+          "day_offset": 0,
+          "key": "janmashtami"
+        },
+        {
+          "base_observance": "shukla_chaturthi",
+          "date": "2027-09-04",
+          "day_offset": 0,
+          "key": "ganesh_chaturthi"
+        },
+        {
+          "base_observance": "shukla_chaturdashi",
+          "date": "2027-09-14",
+          "day_offset": 0,
+          "key": "anant_chaturdashi"
+        },
+        {
+          "base_observance": "shukla_dashami",
+          "date": "2027-10-09",
+          "day_offset": 0,
+          "key": "dussehra_vijayadashami"
+        },
+        {
+          "base_observance": "amavasya",
+          "date": "2027-10-29",
+          "day_offset": 0,
+          "key": "diwali_lakshmi_puja"
+        }
+      ],
+      "lat": 28.6139,
+      "lon": 77.209,
+      "name": "Delhi",
+      "observances": {
+        "amavasya": [
+          {
+            "date": "2027-01-07",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-02-06",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-03-08",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-04-06",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-05-06",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-06-04",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-07-04",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-08-02",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-08-31",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-09-30",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-10-29",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-11-28",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-12-27",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          }
+        ],
+        "ekadashi_krishna": [
+          {
+            "date": "2027-01-03",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-02-02",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-03-03",
+            "rule": "FIRST_QUALIFYING_DAY_WINS"
+          },
+          {
+            "date": "2027-04-02",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-05-02",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-06-01",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-06-30",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-07-29",
+            "rule": "OBSERVE_ON_EKADASHI_END"
+          },
+          {
+            "date": "2027-08-28",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-09-26",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-10-25",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-11-24",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-12-23",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          }
+        ],
+        "ekadashi_shukla": [
+          {
+            "date": "2027-01-19",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-02-17",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-03-18",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-04-17",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-05-16",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-06-14",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-07-14",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-08-12",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-09-11",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-10-11",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-11-10",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-12-09",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          }
+        ],
+        "krishna_ashtami": [
+          {
+            "date": "2027-01-29",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-02-28",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-03-30",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-04-29",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-05-29",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-06-27",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-07-27",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-08-25",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-09-23",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-10-23",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-11-21",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-12-20",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          }
+        ],
+        "purnima": [
+          {
+            "date": "2027-01-22",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-02-20",
+            "rule": "OBSERVE_ON_PURNIMA_END"
+          },
+          {
+            "date": "2027-03-22",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-04-20",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-05-20",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-06-18",
+            "rule": "FIRST_QUALIFYING_DAY_WINS"
+          },
+          {
+            "date": "2027-07-18",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-08-17",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-09-15",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-10-15",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-11-14",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-12-13",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          }
+        ],
+        "sankashti": [
+          {
+            "date": "2027-01-25",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-02-24",
+            "rule": "OBSERVE_ON_CHATURTHI_END"
+          },
+          {
+            "date": "2027-03-25",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-04-24",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-05-23",
+            "rule": "FIRST_QUALIFYING_DAY_WINS"
+          },
+          {
+            "date": "2027-06-22",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-07-22",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-08-20",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-09-19",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-10-18",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-11-17",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-12-16",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          }
+        ],
+        "shivaratri": [
+          {
+            "date": "2027-01-21",
+            "rule": "OBSERVE_ON_SHIVARATRI_END"
+          },
+          {
+            "date": "2027-02-20",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-03-21",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-04-20",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-05-19",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-06-18",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-07-17",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-08-16",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-09-15",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-10-14",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-11-13",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-12-12",
+            "rule": "OBSERVE_ON_SHIVARATRI_END"
+          }
+        ],
+        "shukla_chaturdashi": [
+          {
+            "date": "2027-01-21",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-02-20",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-03-21",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-04-19",
+            "rule": "OBSERVE_ON_CHATURDASHI_SHUKLA_END"
+          },
+          {
+            "date": "2027-05-19",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-06-17",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-07-17",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-08-16",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-09-14",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-10-14",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-11-13",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-12-12",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          }
+        ],
+        "shukla_chaturthi": [
+          {
+            "date": "2027-01-12",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-02-10",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-03-12",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-04-10",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-05-10",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-06-08",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-07-07",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-08-05",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-09-04",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-10-03",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-11-02",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-12-02",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          }
+        ],
+        "shukla_dashami": [
+          {
+            "date": "2027-01-18",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-02-16",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-03-17",
+            "rule": "OBSERVE_ON_DASHAMI_END"
+          },
+          {
+            "date": "2027-04-16",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-05-15",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-06-13",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-07-13",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-08-11",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-09-10",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-10-10",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-11-08",
+            "rule": "FIRST_QUALIFYING_DAY_WINS"
+          },
+          {
+            "date": "2027-12-08",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          }
+        ],
+        "shukla_pratipada": [
+          {
+            "date": "2027-01-08",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-02-07",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-03-09",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-04-07",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-05-07",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-06-05",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-07-04",
+            "rule": "OBSERVE_ON_PRATIPADA_END"
+          },
+          {
+            "date": "2027-08-03",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-09-01",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-10-30",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-11-29",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-12-28",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          }
+        ],
+        "vinayaki": [
+          {
+            "date": "2027-01-25",
+            "rule": "OBSERVE_ON_VINAYAKI_END"
+          },
+          {
+            "date": "2027-02-24",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-03-26",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-04-24",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-05-24",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-06-23",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-07-22",
+            "rule": "FIRST_QUALIFYING_DAY_WINS"
+          },
+          {
+            "date": "2027-08-21",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-09-20",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-10-19",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-11-17",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-12-17",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          }
+        ]
+      }
+    },
+    "mumbai": {
+      "festivals": [
+        {
+          "base_observance": "shivaratri",
+          "date": "2027-03-06",
+          "day_offset": 0,
+          "key": "maha_shivaratri"
+        },
+        {
+          "base_observance": "purnima",
+          "date": "2027-03-21",
+          "day_offset": 0,
+          "key": "holika_dahan"
+        },
+        {
+          "base_observance": "purnima",
+          "date": "2027-03-22",
+          "day_offset": 1,
+          "key": "holi_dhulivandan"
+        },
+        {
+          "base_observance": "shukla_pratipada",
+          "date": "2027-04-07",
+          "day_offset": 0,
+          "key": "gudi_padwa"
+        },
+        {
+          "base_observance": "purnima",
+          "date": "2027-08-17",
+          "day_offset": 0,
+          "key": "narali_purnima"
+        },
+        {
+          "base_observance": "krishna_ashtami",
+          "date": "2027-08-25",
+          "day_offset": 0,
+          "key": "janmashtami"
+        },
+        {
+          "base_observance": "shukla_chaturthi",
+          "date": "2027-09-04",
+          "day_offset": 0,
+          "key": "ganesh_chaturthi"
+        },
+        {
+          "base_observance": "shukla_chaturdashi",
+          "date": "2027-09-14",
+          "day_offset": 0,
+          "key": "anant_chaturdashi"
+        },
+        {
+          "base_observance": "shukla_dashami",
+          "date": "2027-10-09",
+          "day_offset": 0,
+          "key": "dussehra_vijayadashami"
+        },
+        {
+          "base_observance": "amavasya",
+          "date": "2027-10-29",
+          "day_offset": 0,
+          "key": "diwali_lakshmi_puja"
+        }
+      ],
+      "lat": 19.076,
+      "lon": 72.8777,
+      "name": "Mumbai",
+      "observances": {
+        "amavasya": [
+          {
+            "date": "2027-01-07",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-02-06",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-03-08",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-04-06",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-05-06",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-06-04",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-07-04",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-08-02",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-08-31",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-09-30",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-10-29",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-11-28",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-12-27",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          }
+        ],
+        "ekadashi_krishna": [
+          {
+            "date": "2027-01-03",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-02-02",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-03-03",
+            "rule": "FIRST_QUALIFYING_DAY_WINS"
+          },
+          {
+            "date": "2027-04-02",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-05-02",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-06-01",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-06-30",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-07-29",
+            "rule": "OBSERVE_ON_EKADASHI_END"
+          },
+          {
+            "date": "2027-08-28",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-09-26",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-10-25",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-11-24",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-12-23",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          }
+        ],
+        "ekadashi_shukla": [
+          {
+            "date": "2027-01-19",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-02-17",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-03-18",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-04-17",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-05-16",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-06-14",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-07-14",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-08-12",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-09-11",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-10-11",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-11-10",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-12-09",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          }
+        ],
+        "krishna_ashtami": [
+          {
+            "date": "2027-01-29",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-02-28",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-03-30",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-04-29",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-05-29",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-06-27",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-07-27",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-08-25",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-09-23",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-10-23",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-11-21",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-12-20",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          }
+        ],
+        "purnima": [
+          {
+            "date": "2027-01-22",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-02-20",
+            "rule": "OBSERVE_ON_PURNIMA_END"
+          },
+          {
+            "date": "2027-03-22",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-04-20",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-05-20",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-06-18",
+            "rule": "FIRST_QUALIFYING_DAY_WINS"
+          },
+          {
+            "date": "2027-07-18",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-08-17",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-09-15",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-10-15",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-11-14",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-12-13",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          }
+        ],
+        "sankashti": [
+          {
+            "date": "2027-01-25",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-02-24",
+            "rule": "OBSERVE_ON_CHATURTHI_END"
+          },
+          {
+            "date": "2027-03-25",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-04-24",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-05-23",
+            "rule": "FIRST_QUALIFYING_DAY_WINS"
+          },
+          {
+            "date": "2027-06-22",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-07-22",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-08-20",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-09-19",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-10-18",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-11-17",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-12-16",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          }
+        ],
+        "shivaratri": [
+          {
+            "date": "2027-01-21",
+            "rule": "OBSERVE_ON_SHIVARATRI_END"
+          },
+          {
+            "date": "2027-02-20",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-03-21",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-04-20",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-05-19",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-06-18",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-07-17",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-08-16",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-09-15",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-10-14",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-11-13",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-12-12",
+            "rule": "OBSERVE_ON_SHIVARATRI_END"
+          }
+        ],
+        "shukla_chaturdashi": [
+          {
+            "date": "2027-01-21",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-02-20",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-03-21",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-04-19",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-05-19",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-06-17",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-07-17",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-08-16",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-09-14",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-10-14",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-11-13",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-12-12",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          }
+        ],
+        "shukla_chaturthi": [
+          {
+            "date": "2027-01-12",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-02-10",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-03-12",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-04-10",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-05-10",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-06-08",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-07-07",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-08-05",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-09-04",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-10-03",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-11-02",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-12-02",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          }
+        ],
+        "shukla_dashami": [
+          {
+            "date": "2027-01-18",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-02-16",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-03-17",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-04-16",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-05-15",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-06-13",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-07-13",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-08-11",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-09-10",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-10-10",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-11-08",
+            "rule": "FIRST_QUALIFYING_DAY_WINS"
+          },
+          {
+            "date": "2027-12-08",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          }
+        ],
+        "shukla_pratipada": [
+          {
+            "date": "2027-01-08",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-02-07",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-03-09",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-04-07",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-05-07",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-06-05",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-07-04",
+            "rule": "OBSERVE_ON_PRATIPADA_END"
+          },
+          {
+            "date": "2027-08-03",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-09-01",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-10-30",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-11-29",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-12-28",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          }
+        ],
+        "vinayaki": [
+          {
+            "date": "2027-01-25",
+            "rule": "OBSERVE_ON_VINAYAKI_END"
+          },
+          {
+            "date": "2027-02-24",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-03-26",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-04-24",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-05-24",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-06-23",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-07-22",
+            "rule": "FIRST_QUALIFYING_DAY_WINS"
+          },
+          {
+            "date": "2027-08-21",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-09-20",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-10-19",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-11-17",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-12-17",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          }
+        ]
+      }
+    },
+    "nashik": {
+      "festivals": [
+        {
+          "base_observance": "shivaratri",
+          "date": "2027-03-06",
+          "day_offset": 0,
+          "key": "maha_shivaratri"
+        },
+        {
+          "base_observance": "purnima",
+          "date": "2027-03-21",
+          "day_offset": 0,
+          "key": "holika_dahan"
+        },
+        {
+          "base_observance": "purnima",
+          "date": "2027-03-22",
+          "day_offset": 1,
+          "key": "holi_dhulivandan"
+        },
+        {
+          "base_observance": "shukla_pratipada",
+          "date": "2027-04-07",
+          "day_offset": 0,
+          "key": "gudi_padwa"
+        },
+        {
+          "base_observance": "purnima",
+          "date": "2027-08-17",
+          "day_offset": 0,
+          "key": "narali_purnima"
+        },
+        {
+          "base_observance": "krishna_ashtami",
+          "date": "2027-08-25",
+          "day_offset": 0,
+          "key": "janmashtami"
+        },
+        {
+          "base_observance": "shukla_chaturthi",
+          "date": "2027-09-04",
+          "day_offset": 0,
+          "key": "ganesh_chaturthi"
+        },
+        {
+          "base_observance": "shukla_chaturdashi",
+          "date": "2027-09-14",
+          "day_offset": 0,
+          "key": "anant_chaturdashi"
+        },
+        {
+          "base_observance": "shukla_dashami",
+          "date": "2027-10-09",
+          "day_offset": 0,
+          "key": "dussehra_vijayadashami"
+        },
+        {
+          "base_observance": "amavasya",
+          "date": "2027-10-29",
+          "day_offset": 0,
+          "key": "diwali_lakshmi_puja"
+        }
+      ],
+      "lat": 19.9975,
+      "lon": 73.7898,
+      "name": "Nashik",
+      "observances": {
+        "amavasya": [
+          {
+            "date": "2027-01-07",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-02-06",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-03-08",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-04-06",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-05-06",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-06-04",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-07-04",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-08-02",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-08-31",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-09-30",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-10-29",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-11-28",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-12-27",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          }
+        ],
+        "ekadashi_krishna": [
+          {
+            "date": "2027-01-03",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-02-02",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-03-03",
+            "rule": "FIRST_QUALIFYING_DAY_WINS"
+          },
+          {
+            "date": "2027-04-02",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-05-02",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-06-01",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-06-30",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-07-29",
+            "rule": "OBSERVE_ON_EKADASHI_END"
+          },
+          {
+            "date": "2027-08-28",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-09-26",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-10-25",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-11-24",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-12-23",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          }
+        ],
+        "ekadashi_shukla": [
+          {
+            "date": "2027-01-19",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-02-17",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-03-18",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-04-17",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-05-16",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-06-14",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-07-14",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-08-12",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-09-11",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-10-11",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-11-10",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-12-09",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          }
+        ],
+        "krishna_ashtami": [
+          {
+            "date": "2027-01-29",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-02-28",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-03-30",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-04-29",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-05-29",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-06-27",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-07-27",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-08-25",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-09-23",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-10-23",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-11-21",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-12-20",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          }
+        ],
+        "purnima": [
+          {
+            "date": "2027-01-22",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-02-20",
+            "rule": "OBSERVE_ON_PURNIMA_END"
+          },
+          {
+            "date": "2027-03-22",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-04-20",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-05-20",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-06-18",
+            "rule": "FIRST_QUALIFYING_DAY_WINS"
+          },
+          {
+            "date": "2027-07-18",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-08-17",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-09-15",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-10-15",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-11-14",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-12-13",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          }
+        ],
+        "sankashti": [
+          {
+            "date": "2027-01-25",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-02-24",
+            "rule": "OBSERVE_ON_CHATURTHI_END"
+          },
+          {
+            "date": "2027-03-25",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-04-24",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-05-23",
+            "rule": "FIRST_QUALIFYING_DAY_WINS"
+          },
+          {
+            "date": "2027-06-22",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-07-22",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-08-20",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-09-19",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-10-18",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-11-17",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-12-16",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          }
+        ],
+        "shivaratri": [
+          {
+            "date": "2027-01-21",
+            "rule": "OBSERVE_ON_SHIVARATRI_END"
+          },
+          {
+            "date": "2027-02-20",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-03-21",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-04-20",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-05-19",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-06-18",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-07-17",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-08-16",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-09-15",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-10-14",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-11-13",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-12-12",
+            "rule": "OBSERVE_ON_SHIVARATRI_END"
+          }
+        ],
+        "shukla_chaturdashi": [
+          {
+            "date": "2027-01-21",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-02-20",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-03-21",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-04-19",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-05-19",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-06-17",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-07-17",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-08-16",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-09-14",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-10-14",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-11-13",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-12-12",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          }
+        ],
+        "shukla_chaturthi": [
+          {
+            "date": "2027-01-12",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-02-10",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-03-12",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-04-10",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-05-10",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-06-08",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-07-07",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-08-05",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-09-04",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-10-03",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-11-02",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-12-02",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          }
+        ],
+        "shukla_dashami": [
+          {
+            "date": "2027-01-18",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-02-16",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-03-17",
+            "rule": "OBSERVE_ON_DASHAMI_END"
+          },
+          {
+            "date": "2027-04-16",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-05-15",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-06-13",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-07-13",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-08-11",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-09-10",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-10-10",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-11-08",
+            "rule": "FIRST_QUALIFYING_DAY_WINS"
+          },
+          {
+            "date": "2027-12-08",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          }
+        ],
+        "shukla_pratipada": [
+          {
+            "date": "2027-01-08",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-02-07",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-03-09",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-04-07",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-05-07",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-06-05",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-07-04",
+            "rule": "OBSERVE_ON_PRATIPADA_END"
+          },
+          {
+            "date": "2027-08-03",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-09-01",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-10-30",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-11-29",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-12-28",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          }
+        ],
+        "vinayaki": [
+          {
+            "date": "2027-01-25",
+            "rule": "OBSERVE_ON_VINAYAKI_END"
+          },
+          {
+            "date": "2027-02-24",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-03-26",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-04-24",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-05-24",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-06-23",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-07-22",
+            "rule": "FIRST_QUALIFYING_DAY_WINS"
+          },
+          {
+            "date": "2027-08-21",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-09-20",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-10-19",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-11-17",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-12-17",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          }
+        ]
+      }
+    },
+    "pune": {
+      "festivals": [
+        {
+          "base_observance": "shivaratri",
+          "date": "2027-03-06",
+          "day_offset": 0,
+          "key": "maha_shivaratri"
+        },
+        {
+          "base_observance": "purnima",
+          "date": "2027-03-21",
+          "day_offset": 0,
+          "key": "holika_dahan"
+        },
+        {
+          "base_observance": "purnima",
+          "date": "2027-03-22",
+          "day_offset": 1,
+          "key": "holi_dhulivandan"
+        },
+        {
+          "base_observance": "shukla_pratipada",
+          "date": "2027-04-07",
+          "day_offset": 0,
+          "key": "gudi_padwa"
+        },
+        {
+          "base_observance": "purnima",
+          "date": "2027-08-17",
+          "day_offset": 0,
+          "key": "narali_purnima"
+        },
+        {
+          "base_observance": "krishna_ashtami",
+          "date": "2027-08-25",
+          "day_offset": 0,
+          "key": "janmashtami"
+        },
+        {
+          "base_observance": "shukla_chaturthi",
+          "date": "2027-09-04",
+          "day_offset": 0,
+          "key": "ganesh_chaturthi"
+        },
+        {
+          "base_observance": "shukla_chaturdashi",
+          "date": "2027-09-14",
+          "day_offset": 0,
+          "key": "anant_chaturdashi"
+        },
+        {
+          "base_observance": "shukla_dashami",
+          "date": "2027-10-09",
+          "day_offset": 0,
+          "key": "dussehra_vijayadashami"
+        },
+        {
+          "base_observance": "amavasya",
+          "date": "2027-10-29",
+          "day_offset": 0,
+          "key": "diwali_lakshmi_puja"
+        }
+      ],
+      "lat": 18.5204,
+      "lon": 73.8567,
+      "name": "Pune",
+      "observances": {
+        "amavasya": [
+          {
+            "date": "2027-01-07",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-02-06",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-03-08",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-04-06",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-05-06",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-06-04",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-07-04",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-08-02",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-08-31",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-09-30",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-10-29",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-11-28",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-12-27",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          }
+        ],
+        "ekadashi_krishna": [
+          {
+            "date": "2027-01-03",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-02-02",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-03-03",
+            "rule": "FIRST_QUALIFYING_DAY_WINS"
+          },
+          {
+            "date": "2027-04-02",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-05-02",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-06-01",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-06-30",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-07-29",
+            "rule": "OBSERVE_ON_EKADASHI_END"
+          },
+          {
+            "date": "2027-08-28",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-09-26",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-10-25",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-11-24",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-12-23",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          }
+        ],
+        "ekadashi_shukla": [
+          {
+            "date": "2027-01-19",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-02-17",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-03-18",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-04-17",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-05-16",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-06-14",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-07-14",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-08-12",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-09-11",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-10-11",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-11-10",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-12-09",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          }
+        ],
+        "krishna_ashtami": [
+          {
+            "date": "2027-01-29",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-02-28",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-03-30",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-04-29",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-05-29",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-06-27",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-07-27",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-08-25",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-09-23",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-10-23",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-11-21",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-12-20",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          }
+        ],
+        "purnima": [
+          {
+            "date": "2027-01-22",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-02-20",
+            "rule": "OBSERVE_ON_PURNIMA_END"
+          },
+          {
+            "date": "2027-03-22",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-04-20",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-05-20",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-06-18",
+            "rule": "FIRST_QUALIFYING_DAY_WINS"
+          },
+          {
+            "date": "2027-07-18",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-08-17",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-09-15",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-10-15",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-11-14",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-12-13",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          }
+        ],
+        "sankashti": [
+          {
+            "date": "2027-01-25",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-02-24",
+            "rule": "OBSERVE_ON_CHATURTHI_END"
+          },
+          {
+            "date": "2027-03-25",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-04-24",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-05-23",
+            "rule": "FIRST_QUALIFYING_DAY_WINS"
+          },
+          {
+            "date": "2027-06-22",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-07-22",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-08-20",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-09-19",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-10-18",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-11-17",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-12-16",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          }
+        ],
+        "shivaratri": [
+          {
+            "date": "2027-01-21",
+            "rule": "OBSERVE_ON_SHIVARATRI_END"
+          },
+          {
+            "date": "2027-02-20",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-03-21",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-04-20",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-05-19",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-06-18",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-07-17",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-08-16",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-09-15",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-10-14",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-11-13",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-12-12",
+            "rule": "OBSERVE_ON_SHIVARATRI_END"
+          }
+        ],
+        "shukla_chaturdashi": [
+          {
+            "date": "2027-01-21",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-02-20",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-03-21",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-04-19",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-05-19",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-06-17",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-07-17",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-08-16",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-09-14",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-10-14",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-11-13",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-12-12",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          }
+        ],
+        "shukla_chaturthi": [
+          {
+            "date": "2027-01-12",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-02-10",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-03-12",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-04-10",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-05-10",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-06-08",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-07-07",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-08-05",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-09-04",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-10-03",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-11-02",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-12-02",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          }
+        ],
+        "shukla_dashami": [
+          {
+            "date": "2027-01-18",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-02-16",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-03-17",
+            "rule": "OBSERVE_ON_DASHAMI_END"
+          },
+          {
+            "date": "2027-04-16",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-05-15",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-06-13",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-07-13",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-08-11",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-09-10",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-10-10",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-11-08",
+            "rule": "FIRST_QUALIFYING_DAY_WINS"
+          },
+          {
+            "date": "2027-12-08",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          }
+        ],
+        "shukla_pratipada": [
+          {
+            "date": "2027-01-08",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-02-07",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-03-09",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-04-07",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-05-07",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-06-05",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-07-04",
+            "rule": "OBSERVE_ON_PRATIPADA_END"
+          },
+          {
+            "date": "2027-08-03",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-09-01",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-10-30",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-11-29",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-12-28",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          }
+        ],
+        "vinayaki": [
+          {
+            "date": "2027-01-25",
+            "rule": "OBSERVE_ON_VINAYAKI_END"
+          },
+          {
+            "date": "2027-02-24",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-03-26",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-04-24",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-05-24",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-06-23",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-07-22",
+            "rule": "FIRST_QUALIFYING_DAY_WINS"
+          },
+          {
+            "date": "2027-08-21",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-09-20",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-10-19",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-11-17",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-12-17",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          }
+        ]
+      }
+    }
+  },
+  "festival_meta": {
+    "anant_chaturdashi": {
+      "base_observance": "shukla_chaturdashi",
+      "confidence": "kalnirnay",
+      "convention_note": "Bhadrapada Shukla Chaturdashi. Ganesh visarjan.",
+      "display_name": "Anant Chaturdashi",
+      "lunar_month": "bhadrapada",
+      "marathi_name": "अनंत चतुर्दशी"
+    },
+    "diwali_lakshmi_puja": {
+      "base_observance": "amavasya",
+      "confidence": "kalnirnay",
+      "convention_note": "Kartika Amavasya (Lakshmi Pujan day, Amanta).",
+      "display_name": "Diwali / Lakshmi Puja",
+      "lunar_month": "kartika",
+      "marathi_name": "दिवाळी / लक्ष्मी पूजा"
+    },
+    "dussehra_vijayadashami": {
+      "base_observance": "shukla_dashami",
+      "confidence": "kalnirnay",
+      "convention_note": "Ashwin Shukla Dashami.",
+      "display_name": "Dussehra / Vijayadashami",
+      "lunar_month": "ashwin",
+      "marathi_name": "दसरा / विजयादशमी"
+    },
+    "ganesh_chaturthi": {
+      "base_observance": "shukla_chaturthi",
+      "confidence": "kalnirnay",
+      "convention_note": "Bhadrapada Shukla Chaturthi.",
+      "display_name": "Ganesh Chaturthi",
+      "lunar_month": "bhadrapada",
+      "marathi_name": "गणेश चतुर्थी"
+    },
+    "gudi_padwa": {
+      "base_observance": "shukla_pratipada",
+      "confidence": "kalnirnay",
+      "convention_note": "Chaitra Shukla Pratipada. Marathi New Year (Amanta).",
+      "display_name": "Gudi Padwa",
+      "lunar_month": "chaitra",
+      "marathi_name": "गुढी पाडवा"
+    },
+    "holi_dhulivandan": {
+      "base_observance": "purnima",
+      "confidence": "kalnirnay",
+      "convention_note": "Day after Holika Dahan (Phalguna Purnima + 1).",
+      "display_name": "Holi / Dhulivandan",
+      "lunar_month": "phalguna",
+      "marathi_name": "होळी / धुलिवंदन"
+    },
+    "holika_dahan": {
+      "base_observance": "purnima",
+      "confidence": "kalnirnay",
+      "convention_note": "Phalguna Purnima.",
+      "display_name": "Holika Dahan",
+      "lunar_month": "phalguna",
+      "marathi_name": "होलिका दहन"
+    },
+    "janmashtami": {
+      "base_observance": "krishna_ashtami",
+      "confidence": "kalnirnay",
+      "convention_note": "Bhadrapada Krishna Ashtami. Known boundary convention split 24 vs 25 Aug 2027; Kalnirnay/HCI = 25 Aug.",
+      "display_name": "Janmashtami",
+      "lunar_month": "bhadrapada",
+      "marathi_name": "जन्माष्टमी"
+    },
+    "maha_shivaratri": {
+      "base_observance": "shivaratri",
+      "confidence": "kalnirnay",
+      "convention_note": "Magha Krishna Chaturdashi. Not to be confused with monthly Shivaratri (which the engine already emits 12×/yr).",
+      "display_name": "Maha Shivaratri",
+      "lunar_month": "magha",
+      "marathi_name": "महाशिवरात्री"
+    },
+    "narali_purnima": {
+      "base_observance": "purnima",
+      "confidence": "drik_panchang",
+      "convention_note": "Shravana Purnima. Konkan coastal festival. Kalnirnay Aug compilation page lists Narali 16 Aug / Rakhi 17 Aug (convention split); Drik/Mumbai mainstream = 17 Aug. Engine uses 17 Aug.",
+      "display_name": "Narali Purnima / Raksha Bandhan",
+      "lunar_month": "shravana",
+      "marathi_name": "नारळी पौर्णिमा / रक्षाबंधन"
+    }
+  },
+  "observance_meta": {
+    "amavasya": {
+      "anchor": "sunrise",
+      "confidence": "engine_self_consistent",
+      "display_name": "Amavasya",
+      "marathi_name": "अमावस्या",
+      "paksha": "krishna",
+      "tithi": 30,
+      "verified_against": "Engine output (sunrise anchor); NOT yet Drik-verified"
+    },
+    "ekadashi_krishna": {
+      "anchor": "sunrise",
+      "confidence": "kalnirnay",
+      "display_name": "Krishna Ekadashi",
+      "marathi_name": "कृष्ण एकादशी",
+      "paksha": "krishna",
+      "tithi": 26,
+      "verified_against": "Kalnirnay / Smarta sunrise-anchored convention (Pune 2027)"
+    },
+    "ekadashi_shukla": {
+      "anchor": "sunrise",
+      "confidence": "kalnirnay",
+      "display_name": "Shukla Ekadashi",
+      "marathi_name": "शुक्ल एकादशी",
+      "paksha": "shukla",
+      "tithi": 11,
+      "verified_against": "Kalnirnay / Smarta sunrise-anchored convention (Pune 2027)"
+    },
+    "krishna_ashtami": {
+      "anchor": "sunrise",
+      "confidence": "engine_self_consistent",
+      "display_name": "Krishna Ashtami",
+      "marathi_name": "कृष्ण अष्टमी",
+      "paksha": "krishna",
+      "tithi": 23,
+      "verified_against": "Engine output (sunrise anchor); NOT yet Drik-verified"
+    },
+    "purnima": {
+      "anchor": "sunrise",
+      "confidence": "engine_self_consistent",
+      "display_name": "Purnima",
+      "marathi_name": "पौर्णिमा",
+      "paksha": "shukla",
+      "tithi": 15,
+      "verified_against": "Engine output (sunrise anchor); NOT yet Drik-verified"
+    },
+    "sankashti": {
+      "anchor": "moonrise",
+      "confidence": "drik_panchang",
+      "display_name": "Sankashti Chaturthi",
+      "marathi_name": "संकष्टी चतुर्थी",
+      "paksha": "krishna",
+      "tithi": 19,
+      "verified_against": "Drik Panchang (Pune/Mumbai/Nashik/Delhi 2027)"
+    },
+    "shivaratri": {
+      "anchor": "midnight",
+      "confidence": "engine_self_consistent",
+      "display_name": "Monthly Shivaratri",
+      "marathi_name": "मासिक शिवरात्री",
+      "paksha": "krishna",
+      "tithi": 14,
+      "verified_against": "Engine output (midnight anchor); NOT yet Drik-verified"
+    },
+    "shukla_chaturdashi": {
+      "anchor": "sunrise",
+      "confidence": "engine_self_consistent",
+      "display_name": "Shukla Chaturdashi",
+      "marathi_name": "शुक्ल चतुर्दशी",
+      "paksha": "shukla",
+      "tithi": 14,
+      "verified_against": "Engine output (sunrise anchor); NOT yet Drik-verified"
+    },
+    "shukla_chaturthi": {
+      "anchor": "sunrise",
+      "confidence": "engine_self_consistent",
+      "display_name": "Shukla Chaturthi",
+      "marathi_name": "शुक्ल चतुर्थी",
+      "paksha": "shukla",
+      "tithi": 4,
+      "verified_against": "Engine output (sunrise anchor); NOT yet Drik-verified"
+    },
+    "shukla_dashami": {
+      "anchor": "sunrise",
+      "confidence": "engine_self_consistent",
+      "display_name": "Shukla Dashami",
+      "marathi_name": "शुक्ल दशमी",
+      "paksha": "shukla",
+      "tithi": 10,
+      "verified_against": "Engine output (sunrise anchor); NOT yet Drik-verified"
+    },
+    "shukla_pratipada": {
+      "anchor": "sunrise",
+      "confidence": "engine_self_consistent",
+      "display_name": "Shukla Pratipada",
+      "marathi_name": "शुक्ल प्रतिपदा",
+      "paksha": "shukla",
+      "tithi": 1,
+      "verified_against": "Engine output (sunrise anchor); NOT yet Drik-verified"
+    },
+    "vinayaki": {
+      "anchor": "sunrise",
+      "confidence": "engine_self_consistent",
+      "display_name": "Vinayaki Chaturthi",
+      "marathi_name": "विनायकी चतुर्थी",
+      "paksha": "krishna",
+      "tithi": 19,
+      "verified_against": "Engine output (sunrise anchor); corroborated by Drik-verified Sankashti dates"
+    }
+  },
+  "schema_version": 1,
+  "timezone": "Asia/Kolkata",
+  "year": 2027
+}

@@ -1,0 +1,13 @@
+month,expected_date,rule_note
+1,2027-01-25,unique
+2,2027-02-24,no_qualifying_day_keep_most_chaturthi
+3,2027-03-25,unique
+4,2027-04-24,unique
+5,2027-05-23,two_qualifying_first_wins
+6,2027-06-22,unique
+7,2027-07-22,unique
+8,2027-08-20,unique
+9,2027-09-19,unique
+10,2027-10-18,unique
+11,2027-11-17,unique
+12,2027-12-16,unique
