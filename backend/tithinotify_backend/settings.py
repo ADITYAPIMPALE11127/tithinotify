@@ -17,8 +17,6 @@ SECRET_KEY = os.environ.get("DJANGO_SECRET_KEY", "dev-only-insecure-key-change-m
 DEBUG = os.environ.get("DJANGO_DEBUG", "1") == "1"
 ALLOWED_HOSTS = os.environ.get("DJANGO_ALLOWED_HOSTS", "localhost,127.0.0.1").split(",")
 
-# Shared secret for POST /internal/dispatch. Cloudflare Worker cron
-# (STEP 20) sends this in X-Internal-Secret header. Rotate in prod.
 INTERNAL_SECRET = os.environ.get("INTERNAL_SECRET", "dev-internal-secret-change-me")
 
 INSTALLED_APPS = [
@@ -89,11 +87,17 @@ CORS_ALLOWED_ORIGINS = os.environ.get(
     "http://localhost:5173,http://127.0.0.1:5173",
 ).split(",")
 
+# Default deny — views must explicitly opt into AllowAny for public read.
 REST_FRAMEWORK = {
     "DEFAULT_AUTHENTICATION_CLASSES": [
         "rest_framework.authentication.SessionAuthentication",
     ],
     "DEFAULT_PERMISSION_CLASSES": [
-        "rest_framework.permissions.AllowAny",   # tightened in STEP 14
+        "rest_framework.permissions.IsAuthenticated",
     ],
 }
+
+# Session cookie for API auth (frontend on localhost:5173 / Cloudflare Pages)
+SESSION_COOKIE_SAMESITE = "Lax"
+SESSION_COOKIE_HTTPONLY = True
+CSRF_COOKIE_SAMESITE = "Lax"

@@ -3,13 +3,14 @@ Read-only API views + internal dispatch for TithiNotify.
 
 STEP 12: GET /api/calendar, /api/cities
 STEP 13: POST /internal/dispatch (shared-secret, SentLog idempotent)
+STEP 14: calendar/cities stay public (explicit AllowAny); dispatch unchanged
 """
-from rest_framework.decorators import api_view
+from rest_framework.decorators import api_view, permission_classes
+from rest_framework.permissions import AllowAny
 from rest_framework.response import Response
 from rest_framework import status
 
 from django.conf import settings
-from django.utils import timezone
 import datetime as dt
 
 from .calendar_data import load_calendar
@@ -17,6 +18,7 @@ from .dispatch import compute_dispatch, _ist_today
 
 
 @api_view(["GET"])
+@permission_classes([AllowAny])
 def calendar_view(request):
     cal = load_calendar()
     city_key = request.query_params.get("city")
@@ -43,6 +45,7 @@ def calendar_view(request):
 
 
 @api_view(["GET"])
+@permission_classes([AllowAny])
 def cities_view(request):
     cal = load_calendar()
     out = [
@@ -54,19 +57,17 @@ def cities_view(request):
 
 
 @api_view(["POST"])
+@permission_classes([AllowAny])
 def dispatch_view(request):
     """
-    POST /internal/dispatch
-      Headers: X-Internal-Secret: <value of settings.INTERNAL_SECRET>
-      Body (optional): {"date": "YYYY-MM-DD"}   # override IST today for tests
-
-    Returns:
-      {"date": "YYYY-MM-DD", "count": N, "items": [...]}
+    POST /internal/dispatch — NOT under /api/, protected by shared
+    secret header X-Internal-Secret (not session auth). AllowAny here
+    because DRF's IsAuthenticated default would otherwise reject the
+    Cloudflare Worker (which has no session).
     """
     secret = request.headers.get("X-Internal-Secret", "")
     expected = getattr(settings, "INTERNAL_SECRET", "")
     if not expected:
-        # Server misconfiguration: refuse rather than allow.
         return Response(
             {"detail": "internal secret not configured"},
             status=status.HTTP_500_INTERNAL_SERVER_ERROR,
@@ -77,7 +78,6 @@ def dispatch_view(request):
             status=status.HTTP_403_FORBIDDEN,
         )
 
-    # Optional date override (for tests / manual runs)
     date_str = (request.data or {}).get("date")
     if date_str:
         try:
