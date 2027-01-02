@@ -19,7 +19,7 @@
 #   11 = Shukla Ekadashi, 26 = Krishna Ekadashi
 #   15 = Purnima, 30 = Amavasya
 #   19 = Krishna Chaturthi (Sankashti)
-#   29 = Krishna Chaturdashi (Shivaratri)   <-- FIXED (was 14)
+#   29 = Krishna Chaturdashi (Shivaratri)
 #   4  = Shukla Chaturthi (Vinayaki, Ganesh Chaturthi)
 
 version: 1
@@ -131,6 +131,7 @@ observances:
       Traditional rule: Vinayaka Chaturthi must be madhyahna-vyapini
       (tithi prevailing at midday). Some calendars use sunrise anchor
       and may differ by 1 day near boundaries.
+      Dec 2027 has TWO Vinayaki Chaturthis: 1 Dec and 31 Dec.
 
   purnima:
     display_name: "Purnima"
@@ -139,15 +140,21 @@ observances:
     paksha: shukla
     anchor: sunrise
     occurrences: monthly
-    confidence: engine_self_consistent
-    verified_against: "Engine output (sunrise anchor); NOT yet Drik-verified"
+    confidence: kalnirnay
+    verified_against: "Bhakti5 Pune / SwarnSiddhi Pune 2027 Purnima list (12 dates, exact match)"
     edge_rules:
       - UNIQUE_QUALIFYING_DAY
       - FIRST_QUALIFYING_DAY_WINS
       - OBSERVE_ON_PURNIMA_END
     divergence_notes: |
-      Full-moon day. Fixture regenerated from engine output after STEP 8
-      fabricated table was caught (Aug 17, Nov 14 corrected).
+      STEP 16c-3: externally verified against Bhakti5 (Pune) and
+      SwarnSiddhi (Pune) 2027 Purnima lists — 12/12 exact match:
+        22 Jan, 20 Feb, 22 Mar, 20 Apr, 20 May, 18 Jun,
+        18 Jul, 17 Aug, 15 Sep, 15 Oct, 14 Nov, 13 Dec.
+      Note: some traditions keep the fast on the evening before when
+      Purnima has already begun by sunset (e.g. Holika Dahan, Kojagiri).
+      Engine uses the sunrise-day rule, which matches the published
+      Purnima vrat dates listed above.
 
   amavasya:
     display_name: "Amavasya"
@@ -156,16 +163,20 @@ observances:
     paksha: krishna
     anchor: sunrise
     occurrences: monthly
-    confidence: engine_self_consistent
-    verified_against: "Engine output (sunrise anchor); NOT yet Drik-verified"
+    confidence: kalnirnay
+    verified_against: "Bhakti5 Pune / Good Era / Amavasya Calendar Pune 2027 list (13 dates, exact match)"
     edge_rules:
       - UNIQUE_QUALIFYING_DAY
       - FIRST_QUALIFYING_DAY_WINS
       - OBSERVE_ON_AMAVASYA_END
     divergence_notes: |
-      New-moon day. Aug 2027 has TWO Amavasyas (2 Aug, 31 Aug) — one per
-      lunar month, both inside the Gregorian month. Fixture regenerated
-      from engine output after STEP 8 fabricated table was caught.
+      STEP 16c-3: externally verified against Bhakti5 (Pune), Good Era,
+      and Amavasya Calendar (Pune) 2027 lists — 13/13 exact match:
+        7 Jan, 6 Feb, 8 Mar, 6 Apr, 6 May, 4 Jun, 4 Jul,
+        2 Aug, 31 Aug, 30 Sep, 29 Oct, 28 Nov, 27 Dec.
+      Aug 2027 has TWO Amavasyas (2 Aug, 31 Aug). Mahalaya Amavasya
+      tarpan/shraddha may follow the afternoon rule (29 Sep) even
+      though the sunrise-day is 30 Sep — engine uses sunrise-day.
 
   # ---------- Base tithi observances (for curated annual festivals) ----------
 
@@ -365,7 +376,7 @@ edge_rules:
   OBSERVE_ON_CHATURTHI_END: "No moonrise-qualifying day; day with max overlap with Krishna Chaturthi window."
   OBSERVE_ON_EKADASHI_END: "No sunrise-qualifying day; day with max overlap with Ekadashi window."
   OBSERVE_ON_SHIVARATRI_END: "No midnight-qualifying day; day with max overlap with Krishna Chaturdashi window."
-  OBSERVE_ON_VINAYAKI_END: "No sunrise-qualifying day; day with max overlap with Vinayaki window."
+  OBSERVE_ON_VINAYAKI_END: "No midday-qualifying day; day with max overlap with Vinayaki window."
   OBSERVE_ON_PURNIMA_END: "No sunrise-qualifying day; day with max overlap with Purnima window."
   OBSERVE_ON_AMAVASYA_END: "No sunrise-qualifying day; day with max overlap with Amavasya window."
   OBSERVE_ON_PRATIPADA_END: "No sunrise-qualifying day; day with max overlap with Shukla Pratipada window."

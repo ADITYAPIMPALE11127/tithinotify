@@ -2826,12 +2826,12 @@
   "observance_meta": {
     "amavasya": {
       "anchor": "sunrise",
-      "confidence": "engine_self_consistent",
+      "confidence": "kalnirnay",
       "display_name": "Amavasya",
       "marathi_name": "अमावस्या",
       "paksha": "krishna",
       "tithi": 30,
-      "verified_against": "Engine output (sunrise anchor); NOT yet Drik-verified"
+      "verified_against": "Bhakti5 Pune / Good Era / Amavasya Calendar Pune 2027 list (13 dates, exact match)"
     },
     "ekadashi_krishna": {
       "anchor": "sunrise",
@@ -2862,12 +2862,12 @@
     },
     "purnima": {
       "anchor": "sunrise",
-      "confidence": "engine_self_consistent",
+      "confidence": "kalnirnay",
       "display_name": "Purnima",
       "marathi_name": "पौर्णिमा",
       "paksha": "shukla",
       "tithi": 15,
-      "verified_against": "Engine output (sunrise anchor); NOT yet Drik-verified"
+      "verified_against": "Bhakti5 Pune / SwarnSiddhi Pune 2027 Purnima list (12 dates, exact match)"
     },
     "sankashti": {
       "anchor": "moonrise",
