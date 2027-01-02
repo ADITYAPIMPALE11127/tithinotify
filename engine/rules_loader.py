@@ -1,12 +1,7 @@
 """
-STEP 10c: rules.yaml loader.
-
-Loads the canonical rule definitions and provides:
-  - get_observance(key) -> dict
-  - all_observances() -> dict[key, dict]
-  - all_festivals() -> dict[key, dict]
-  - validate_rules() -> raises on schema violations
-  - dispatch table: maps observance key -> engine function
+STEP 16c-1d: rules.yaml loader. Anchor enum extended to allow
+'midnight_end' (night between D and D+1, Shivaratri) and 'midday'
+(pending Vinayaki fix in STEP 16c-2).
 """
 from __future__ import annotations
 
@@ -31,7 +26,7 @@ _FESTIVAL_REQUIRED = {
 }
 
 _VALID_PAKSHA = {"shukla", "krishna", "both"}
-_VALID_ANCHOR = {"sunrise", "sunset", "moonrise", "midnight"}
+_VALID_ANCHOR = {"sunrise", "sunset", "moonrise", "midnight", "midnight_end", "midday"}
 _VALID_CONFIDENCE = {"drik_panchang", "kalnirnay", "engine_self_consistent"}
 _VALID_OCCURRENCES = {"monthly", "annual"}
 
@@ -73,7 +68,6 @@ def validate_rules(rules: dict) -> None:
                     f"edge rule '{er}'"
                 )
 
-    # annual_festivals (optional but validated if present)
     fests = rules.get("annual_festivals", {})
     if fests:
         if not isinstance(fests, dict):

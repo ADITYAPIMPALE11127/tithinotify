@@ -2,49 +2,42 @@
 Single source of truth for expected 2027 Pune dates for:
   Shivaratri, Vinayaki, Purnima, Amavasya.
 
-STEP 8b: corrected to match engine output. The STEP 8 fixture tables were
-hand-fabricated and wrong; validation exposed the mismatches. Engine
-output is astronomically consistent:
+STEP 16c-1c: Shivaratri dates corrected to Drik-published list
+(5 Jan, 4 Feb, 6 Mar, 5 Apr, 4 May, 3 Jun, 2 Jul, 31 Jul, 30 Aug,
+28 Sep, 27 Oct, 26 Nov, 25 Dec) after fixing tithi 14->29 and anchor
+midnight->midnight_end. All 13 dates now match Drik.
 
-  - Vinayaki (Krishna Chaturthi at sunrise) is corroborated by the
-    Drik-verified Sankashti dates (same tithi, different anchor): many
-    Vinayaki dates match Sankashti exactly (25 Jan, 24 Feb, 24 Apr, ...).
-  - Shivaratri (Krishna Chaturdashi at midnight) confirmed via tithi
-    probe: engine dates have tithi 14 at the anchor instant.
-  - Purnima/Amavasya are sunrise-anchored standard rules.
-
-CONFIDENCE NOTE (for STEP 9 rules.yaml):
-  These fixture dates are ENGINE-SELF-CONSISTENT, not externally
-  Drik-verified except where they coincide with Sankashti. Mark as
-  `verified_against: engine_self_consistent` in rules.yaml; do not claim
-  Drik oracle status until an external cross-check is run.
+Vinayaki still uses tithi 19 (WRONG — known bug, STEP 16c-2 fix pending).
+Purnima / Amavasya engine-self-consistent only.
 
 Schema:
-  SHIVARATRI_2027 = [iso, ...]      # 12 dates (one per lunar month)
-  VINAYAKI_2027   = [iso, ...]      # 12 dates
-  PURNIMA_2027    = [iso, ...]      # 12 dates
-  AMAVASYA_2027   = [iso, ...]      # 13 dates (Aug has 2: 2 Aug and 31 Aug)
+  SHIVARATRI_2027 = [iso, ...]
+  VINAYAKI_2027   = [iso, ...]
+  PURNIMA_2027    = [iso, ...]
+  AMAVASYA_2027   = [iso, ...]
 """
 
-# Monthly Shivaratri — Krishna Chaturdashi at IST midnight
+# Monthly Shivaratri — Krishna Chaturdashi (tithi 29) at END-of-day midnight
+# Drik-published 2027 dates (13 entries; Aug has two: 31 Jul + 30 Aug)
 SHIVARATRI_2027 = [
-    "2027-01-21",
-    "2027-02-20",
-    "2027-03-21",
-    "2027-04-20",
-    "2027-05-19",
-    "2027-06-18",
-    "2027-07-17",
-    "2027-08-16",
-    "2027-09-15",
-    "2027-10-14",
-    "2027-11-13",
-    "2027-12-12",
+    "2027-01-05",
+    "2027-02-04",
+    "2027-03-06",
+    "2027-04-05",
+    "2027-05-04",
+    "2027-06-03",
+    "2027-07-02",
+    "2027-07-31",
+    "2027-08-30",
+    "2027-09-28",
+    "2027-10-27",
+    "2027-11-26",
+    "2027-12-25",
 ]
 
-# Monthly Vinayaki — Krishna Chaturthi at sunrise
-# (matches Sankashti dates where the tithi starts before both events,
-#  and is 1 day later where the tithi starts between sunrise and moonrise)
+# Monthly Vinayaki — CURRENTLY WRONG (tithi 19 = Sankashti Chaturthi).
+# Known bug — STEP 16c-2 will fix to tithi 4 + midday anchor.
+# Fixture kept as-is for now so validate still reflects current engine.
 VINAYAKI_2027 = [
     "2027-01-25",
     "2027-02-24",
@@ -60,7 +53,7 @@ VINAYAKI_2027 = [
     "2027-12-17",
 ]
 
-# Purnima — Shukla Purnima at sunrise
+# Purnima — Shukla Purnima at sunrise (engine-self-consistent)
 PURNIMA_2027 = [
     "2027-01-22",
     "2027-02-20",
@@ -76,7 +69,7 @@ PURNIMA_2027 = [
     "2027-12-13",
 ]
 
-# Amavasya — Krishna Amavasya at sunrise
+# Amavasya — Krishna Amavasya at sunrise (engine-self-consistent)
 AMAVASYA_2027 = [
     "2027-01-07",
     "2027-02-06",

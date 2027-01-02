@@ -6,7 +6,7 @@
 #   marathi_name:   Marathi name (Devanagari) shown in UI
 #   tithi:          tithi number 1..30 (see tithi map below)
 #   paksha:         shukla | krishna | both
-#   anchor:         sunrise | sunset | moonrise | midnight
+#   anchor:         sunrise | sunset | moonrise | midnight | midnight_end | midday
 #   occurrences:    "monthly" | "annual"
 #   confidence:     drik_panchang | kalnirnay | engine_self_consistent
 #   verified_against: free-text description of the oracle used
@@ -18,8 +18,9 @@
 #   16..30 = Krishna Pratipada .. Amavasya
 #   11 = Shukla Ekadashi, 26 = Krishna Ekadashi
 #   15 = Purnima, 30 = Amavasya
-#   19 = Krishna Chaturthi (Sankashti / Vinayaki)
-#   14 = Krishna Chaturdashi (Shivaratri)
+#   19 = Krishna Chaturthi (Sankashti)
+#   29 = Krishna Chaturdashi (Shivaratri)   <-- FIXED (was 14)
+#   4  = Shukla Chaturthi (Vinayaki, Ganesh Chaturthi)
 
 version: 1
 
@@ -89,25 +90,27 @@ observances:
   shivaratri:
     display_name: "Monthly Shivaratri"
     marathi_name: "मासिक शिवरात्री"
-    tithi: 14
+    tithi: 29
     paksha: krishna
-    anchor: midnight
+    anchor: midnight_end
     occurrences: monthly
-    confidence: engine_self_consistent
-    verified_against: "Engine output (midnight anchor); NOT yet Drik-verified"
+    confidence: drik_panchang
+    verified_against: "Drik Panchang 2027 (13 published dates, Pune)"
     edge_rules:
       - UNIQUE_QUALIFYING_DAY
       - FIRST_QUALIFYING_DAY_WINS
       - OBSERVE_ON_SHIVARATRI_END
     divergence_notes: |
-      Anchor is IST midnight (00:00 at start of civil date) as a proxy
-      for nishita kala (true nishita = ~8th muhurta of night, ~24 min
-      around local midnight). Open debt: refine to true nishita, or
-      accept civil-date-start-midnight convention. Revisit when Drik
-      Shivaratri 2027 dates are externally cross-checked.
-      NOTE: fixtures in scripts/observances_2027_expected.py were
-      regenerated from engine output after fabricated tables were caught —
-      this observance is NOT Drik-oracle validated yet.
+      STEP 16c fix: tithi 14 (Shukla Chaturdashi) -> 29 (Krishna
+      Chaturdashi), and anchor start-of-day midnight -> end-of-day
+      midnight (00:00 of D+1, the "night of D" in Hindu reckoning).
+      All 13 Drik-published 2027 dates now match:
+        5 Jan, 4 Feb, 6 Mar, 5 Apr, 4 May, 3 Jun, 2 Jul, 31 Jul,
+        30 Aug, 28 Sep, 27 Oct, 26 Nov, 25 Dec.
+      NOTE: anchor is still IST midnight (proxy for true nishita kala
+      ~8th muhurta of night, ~24 min around local midnight). The
+      tithi+anchor fix aligns dates with Drik; true nishita-kala
+      refinement is a separate open debt.
 
   vinayaki:
     display_name: "Vinayaki Chaturthi"
@@ -117,16 +120,17 @@ observances:
     anchor: sunrise
     occurrences: monthly
     confidence: engine_self_consistent
-    verified_against: "Engine output (sunrise anchor); corroborated by Drik-verified Sankashti dates"
+    verified_against: "Engine output (sunrise anchor); NOT yet Drik-verified"
     edge_rules:
       - UNIQUE_QUALIFYING_DAY
       - FIRST_QUALIFYING_DAY_WINS
       - OBSERVE_ON_VINAYAKI_END
     divergence_notes: |
-      Same tithi as Sankashti but sunrise anchor. Many Vinayaki dates
-      match Sankashti (25 Jan, 24 Feb, 24 Apr, ...) — corroborates
-      astronomical correctness. Where Vinayaki is 1 day after Sankashti,
-      K.Chaturthi starts between sunrise and moonrise.
+      KNOWN BUG (STEP 16c-2 pending): tithi 19 is Sankashti's Krishna
+      Chaturthi, NOT Vinayaki. Vinayaki should be Shukla Chaturthi
+      (tithi 4) with a midday anchor. Current output (25 Jan etc.)
+      is wrong — will be fixed in STEP 16c-2.
+      Do NOT share app with users until this is fixed.
 
   purnima:
     display_name: "Purnima"
@@ -163,10 +167,7 @@ observances:
       lunar month, both inside the Gregorian month. Fixture regenerated
       from engine output after STEP 8 fabricated table was caught.
 
-  # ---------- NEW base observances (STEP 10c) ----------
-  # These are base tithi observances required by the curated annual
-  # festivals below. Rule-based, same machinery as above. NOT yet
-  # Drik-validated — confidence engine_self_consistent.
+  # ---------- Base tithi observances (for curated annual festivals) ----------
 
   shukla_pratipada:
     display_name: "Shukla Pratipada"
@@ -253,23 +254,7 @@ observances:
       Shukla Dashami. Base for Dussehra / Vijayadashami (Ashwin Shukla
       Dashami).
 
-# ---------- CURATED ANNUAL FESTIVALS (STEP 10c) ----------
-# Hand-curated. Each festival attaches to a base observance + a lunar
-# month, with a 2027 date pinned from Kalnirnay/Drik sources.
-#
-# LIMITATION (documented): the base observance is computed in its
-# Gregorian month; the `lunar_month` field records which Amanta month
-# the festival belongs to, but the 2027 date is PINNED as the oracle
-# value. Generalisation to 2028+ requires an Amanta-month mapping
-# (future step) or re-pinning the date each year.
-#
-# Fields:
-#   base_observance: key into observances above
-#   lunar_month:     Amanta month name (chaitra, vaishakh, ...)
-#   date_2027:       pinned 2027 date (IST civil date)
-#   day_offset:      0 (same day as base) or 1 (day after base, e.g. Holi)
-#   confidence:      kalnirnay | drik_panchang | engine_self_consistent
-#   convention_note: free-text, esp. for split dates
+# ---------- CURATED ANNUAL FESTIVALS ----------
 
 annual_festivals:
 
@@ -281,7 +266,7 @@ annual_festivals:
     date_2027: "2027-03-06"
     day_offset: 0
     confidence: kalnirnay
-    convention_note: "Magha Krishna Chaturdashi. Not to be confused with monthly Shivaratri (which the engine already emits 12×/yr)."
+    convention_note: "Magha Krishna Chaturdashi. Not to be confused with monthly Shivaratri (which the engine already emits 12-13x/yr)."
 
   holika_dahan:
     display_name: "Holika Dahan"
@@ -379,8 +364,8 @@ edge_rules:
   FIRST_QUALIFYING_DAY_WINS: "Smarta: first day of a multi-day qualifying run wins."
   OBSERVE_ON_CHATURTHI_END: "No moonrise-qualifying day; day with max overlap with Krishna Chaturthi window."
   OBSERVE_ON_EKADASHI_END: "No sunrise-qualifying day; day with max overlap with Ekadashi window."
-  OBSERVE_ON_SHIVARATRI_END: "No midnight-qualifying day; day with max overlap with K.Chaturdashi window."
-  OBSERVE_ON_VINAYAKI_END: "No sunrise-qualifying day; day with max overlap with K.Chaturthi window."
+  OBSERVE_ON_SHIVARATRI_END: "No midnight-qualifying day; day with max overlap with Krishna Chaturdashi window."
+  OBSERVE_ON_VINAYAKI_END: "No sunrise-qualifying day; day with max overlap with Vinayaki window."
   OBSERVE_ON_PURNIMA_END: "No sunrise-qualifying day; day with max overlap with Purnima window."
   OBSERVE_ON_AMAVASYA_END: "No sunrise-qualifying day; day with max overlap with Amavasya window."
   OBSERVE_ON_PRATIPADA_END: "No sunrise-qualifying day; day with max overlap with Shukla Pratipada window."

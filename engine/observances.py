@@ -1,20 +1,10 @@
 """
-Rule-based observances. STEP 10c: adds a generic `find_base_observance`
-so the 5 new base tithis (Shukla Pratipada, Krishna Ashtami, Shukla
-Chaturthi, Shukla Chaturdashi, Shukla Dashami) are computed with the
-same machinery as the existing observances.
+Rule-based observances. STEP 16c-1b: Shivaratri anchor = midnight at
+END of civil day (00:00 of D+1), not start (00:00 of D).
 
-Existing functions (Sankashti, Ekadashi, Shivaratri, Vinayaki, Purnima,
-Amavasya) are unchanged from STEP 8.
-
-Anchor conventions (per Drik Panchang):
-  Sankashti   — Krishna Chaturthi (19) at MOONRISE
-  Ekadashi    — Shukla 11 / Krishna 26 at SUNRISE
-  Shivaratri  — Krishna Chaturdashi (14) at MIDNIGHT (nishita proxy)
-  Vinayaki    — Krishna Chaturthi (19) at SUNRISE
-  Purnima     — Shukla Purnima (15) at SUNRISE
-  Amavasya    — Krishna Amavasya (30) at SUNRISE
-  Base tithis — sunrise anchor, generic
+This is the night between D and D+1 — the "night of D" in Hindu
+reckoning. Shifts every Shivaratri date by -1 day vs the start-of-day
+anchor, matching the 13 published Drik 2027 dates.
 """
 from __future__ import annotations
 
@@ -42,7 +32,7 @@ KRISHNA_CHATURTHI = 19
 KRISHNA_ASHTAMI = 23
 KRISHNA_EKADASHI = 26
 KRISHNA_TRAYODASHI = 28
-SHIVARATRI = 14
+SHIVARATRI = 29
 AMAVASYA = 30
 
 EKADASHI_TITHIS = (SHUKLA_EKADASHI, KRISHNA_EKADASHI)
@@ -86,7 +76,15 @@ def moonrise_on_ist_date(date, lat, lon) -> Optional[float]:
 
 
 def midnight_on_ist_date(date: dt.date) -> float:
+    """Midnight at the START of civil day `date` (00:00 IST of date)."""
     return civil_date_to_jd_ist_midnight(date)
+
+
+def midnight_end_of_ist_date(date: dt.date) -> float:
+    """Midnight at the END of civil day `date` (00:00 IST of date+1).
+    This is the night between `date` and `date+1` — 'night of date' in
+    Hindu reckoning. Used as Shivaratri anchor."""
+    return civil_date_to_jd_ist_midnight(date + dt.timedelta(days=1))
 
 
 # ---------- tithi window helpers ----------
@@ -320,17 +318,26 @@ def _find_observance_in_month(
     return [ObservanceResult(best[0], best[2], best[1], fallback_rule_name, [])]
 
 
-# ---------- Shivaratri / Vinayaki / Purnima / Amavasya ----------
+# ---------- Shivaratri (STEP 16c-1b: END-of-day midnight anchor) ----------
 
 def find_shivaratri(year: int, month: int, lat: float, lon: float) -> list:
+    """
+    Monthly Shivaratri: Krishna Chaturdashi (tithi 29) checked at the
+    midnight that ENDS the civil day (00:00 of D+1) — the night between
+    D and D+1 ('night of D' in Hindu reckoning).
+
+    This matches the 13 published Drik 2027 dates (5 Jan, 4 Feb, ...).
+    """
     results = _find_observance_in_month(
         year, month, lat, lon, SHIVARATRI,
-        lambda dd: midnight_on_ist_date(dd),
+        lambda dd: midnight_end_of_ist_date(dd),
         "OBSERVE_ON_SHIVARATRI_END",
     )
     results.sort(key=lambda x: x.month_date)
     return results
 
+
+# ---------- Vinayaki / Purnima / Amavasya ----------
 
 def find_vinayaki(year: int, month: int, lat: float, lon: float) -> list:
     results = _find_observance_in_month(
@@ -362,20 +369,12 @@ def find_amavasya(year: int, month: int, lat: float, lon: float) -> list:
     return results
 
 
-# ---------- NEW in STEP 10c: generic base tithi finder ----------
+# ---------- Base tithi finder ----------
 
 def find_base_observance(
     year: int, month: int, lat: float, lon: float,
     tithi: int, fallback_rule_name: str,
 ) -> list:
-    """
-    Generic sunrise-anchored tithi finder for the new base observances
-    (Shukla Pratipada=1, Krishna Ashtami=23, Shukla Chaturthi=4,
-    Shukla Chaturdashi=14, Shukla Dashami=10).
-
-    Same machinery as Purnima/Amavasya: sunrise anchor, Smarta
-    first-qualifying-day-wins, max-overlap fallback.
-    """
     results = _find_observance_in_month(
         year, month, lat, lon, tithi,
         lambda dd: sunrise_on_ist_date(dd, lat, lon),

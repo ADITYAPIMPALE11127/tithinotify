@@ -377,52 +377,56 @@
         ],
         "shivaratri": [
           {
-            "date": "2027-01-21",
-            "rule": "OBSERVE_ON_SHIVARATRI_END"
-          },
-          {
-            "date": "2027-02-20",
+            "date": "2027-01-05",
             "rule": "UNIQUE_QUALIFYING_DAY"
           },
           {
-            "date": "2027-03-21",
+            "date": "2027-02-04",
             "rule": "UNIQUE_QUALIFYING_DAY"
           },
           {
-            "date": "2027-04-20",
+            "date": "2027-03-06",
             "rule": "UNIQUE_QUALIFYING_DAY"
           },
           {
-            "date": "2027-05-19",
+            "date": "2027-04-05",
             "rule": "UNIQUE_QUALIFYING_DAY"
           },
           {
-            "date": "2027-06-18",
+            "date": "2027-05-04",
             "rule": "UNIQUE_QUALIFYING_DAY"
           },
           {
-            "date": "2027-07-17",
+            "date": "2027-06-03",
             "rule": "UNIQUE_QUALIFYING_DAY"
           },
           {
-            "date": "2027-08-16",
+            "date": "2027-07-02",
             "rule": "UNIQUE_QUALIFYING_DAY"
           },
           {
-            "date": "2027-09-15",
+            "date": "2027-07-31",
             "rule": "UNIQUE_QUALIFYING_DAY"
           },
           {
-            "date": "2027-10-14",
+            "date": "2027-08-30",
             "rule": "UNIQUE_QUALIFYING_DAY"
           },
           {
-            "date": "2027-11-13",
+            "date": "2027-09-28",
             "rule": "UNIQUE_QUALIFYING_DAY"
           },
           {
-            "date": "2027-12-12",
-            "rule": "OBSERVE_ON_SHIVARATRI_END"
+            "date": "2027-10-27",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-11-26",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-12-25",
+            "rule": "FIRST_QUALIFYING_DAY_WINS"
           }
         ],
         "shukla_chaturdashi": [
@@ -1054,52 +1058,56 @@
         ],
         "shivaratri": [
           {
-            "date": "2027-01-21",
-            "rule": "OBSERVE_ON_SHIVARATRI_END"
-          },
-          {
-            "date": "2027-02-20",
+            "date": "2027-01-05",
             "rule": "UNIQUE_QUALIFYING_DAY"
           },
           {
-            "date": "2027-03-21",
+            "date": "2027-02-04",
             "rule": "UNIQUE_QUALIFYING_DAY"
           },
           {
-            "date": "2027-04-20",
+            "date": "2027-03-06",
             "rule": "UNIQUE_QUALIFYING_DAY"
           },
           {
-            "date": "2027-05-19",
+            "date": "2027-04-05",
             "rule": "UNIQUE_QUALIFYING_DAY"
           },
           {
-            "date": "2027-06-18",
+            "date": "2027-05-04",
             "rule": "UNIQUE_QUALIFYING_DAY"
           },
           {
-            "date": "2027-07-17",
+            "date": "2027-06-03",
             "rule": "UNIQUE_QUALIFYING_DAY"
           },
           {
-            "date": "2027-08-16",
+            "date": "2027-07-02",
             "rule": "UNIQUE_QUALIFYING_DAY"
           },
           {
-            "date": "2027-09-15",
+            "date": "2027-07-31",
             "rule": "UNIQUE_QUALIFYING_DAY"
           },
           {
-            "date": "2027-10-14",
+            "date": "2027-08-30",
             "rule": "UNIQUE_QUALIFYING_DAY"
           },
           {
-            "date": "2027-11-13",
+            "date": "2027-09-28",
             "rule": "UNIQUE_QUALIFYING_DAY"
           },
           {
-            "date": "2027-12-12",
-            "rule": "OBSERVE_ON_SHIVARATRI_END"
+            "date": "2027-10-27",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-11-26",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-12-25",
+            "rule": "FIRST_QUALIFYING_DAY_WINS"
           }
         ],
         "shukla_chaturdashi": [
@@ -1731,52 +1739,56 @@
         ],
         "shivaratri": [
           {
-            "date": "2027-01-21",
-            "rule": "OBSERVE_ON_SHIVARATRI_END"
-          },
-          {
-            "date": "2027-02-20",
+            "date": "2027-01-05",
             "rule": "UNIQUE_QUALIFYING_DAY"
           },
           {
-            "date": "2027-03-21",
+            "date": "2027-02-04",
             "rule": "UNIQUE_QUALIFYING_DAY"
           },
           {
-            "date": "2027-04-20",
+            "date": "2027-03-06",
             "rule": "UNIQUE_QUALIFYING_DAY"
           },
           {
-            "date": "2027-05-19",
+            "date": "2027-04-05",
             "rule": "UNIQUE_QUALIFYING_DAY"
           },
           {
-            "date": "2027-06-18",
+            "date": "2027-05-04",
             "rule": "UNIQUE_QUALIFYING_DAY"
           },
           {
-            "date": "2027-07-17",
+            "date": "2027-06-03",
             "rule": "UNIQUE_QUALIFYING_DAY"
           },
           {
-            "date": "2027-08-16",
+            "date": "2027-07-02",
             "rule": "UNIQUE_QUALIFYING_DAY"
           },
           {
-            "date": "2027-09-15",
+            "date": "2027-07-31",
             "rule": "UNIQUE_QUALIFYING_DAY"
           },
           {
-            "date": "2027-10-14",
+            "date": "2027-08-30",
             "rule": "UNIQUE_QUALIFYING_DAY"
           },
           {
-            "date": "2027-11-13",
+            "date": "2027-09-28",
             "rule": "UNIQUE_QUALIFYING_DAY"
           },
           {
-            "date": "2027-12-12",
-            "rule": "OBSERVE_ON_SHIVARATRI_END"
+            "date": "2027-10-27",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-11-26",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-12-25",
+            "rule": "FIRST_QUALIFYING_DAY_WINS"
           }
         ],
         "shukla_chaturdashi": [
@@ -2408,52 +2420,56 @@
         ],
         "shivaratri": [
           {
-            "date": "2027-01-21",
-            "rule": "OBSERVE_ON_SHIVARATRI_END"
-          },
-          {
-            "date": "2027-02-20",
+            "date": "2027-01-05",
             "rule": "UNIQUE_QUALIFYING_DAY"
           },
           {
-            "date": "2027-03-21",
+            "date": "2027-02-04",
             "rule": "UNIQUE_QUALIFYING_DAY"
           },
           {
-            "date": "2027-04-20",
+            "date": "2027-03-06",
             "rule": "UNIQUE_QUALIFYING_DAY"
           },
           {
-            "date": "2027-05-19",
+            "date": "2027-04-05",
             "rule": "UNIQUE_QUALIFYING_DAY"
           },
           {
-            "date": "2027-06-18",
+            "date": "2027-05-04",
             "rule": "UNIQUE_QUALIFYING_DAY"
           },
           {
-            "date": "2027-07-17",
+            "date": "2027-06-03",
             "rule": "UNIQUE_QUALIFYING_DAY"
           },
           {
-            "date": "2027-08-16",
+            "date": "2027-07-02",
             "rule": "UNIQUE_QUALIFYING_DAY"
           },
           {
-            "date": "2027-09-15",
+            "date": "2027-07-31",
             "rule": "UNIQUE_QUALIFYING_DAY"
           },
           {
-            "date": "2027-10-14",
+            "date": "2027-08-30",
             "rule": "UNIQUE_QUALIFYING_DAY"
           },
           {
-            "date": "2027-11-13",
+            "date": "2027-09-28",
             "rule": "UNIQUE_QUALIFYING_DAY"
           },
           {
-            "date": "2027-12-12",
-            "rule": "OBSERVE_ON_SHIVARATRI_END"
+            "date": "2027-10-27",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-11-26",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-12-25",
+            "rule": "FIRST_QUALIFYING_DAY_WINS"
           }
         ],
         "shukla_chaturdashi": [
@@ -2777,7 +2793,7 @@
     "maha_shivaratri": {
       "base_observance": "shivaratri",
       "confidence": "kalnirnay",
-      "convention_note": "Magha Krishna Chaturdashi. Not to be confused with monthly Shivaratri (which the engine already emits 12×/yr).",
+      "convention_note": "Magha Krishna Chaturdashi. Not to be confused with monthly Shivaratri (which the engine already emits 12-13x/yr).",
       "display_name": "Maha Shivaratri",
       "lunar_month": "magha",
       "marathi_name": "महाशिवरात्री"
@@ -2847,13 +2863,13 @@
       "verified_against": "Drik Panchang (Pune/Mumbai/Nashik/Delhi 2027)"
     },
     "shivaratri": {
-      "anchor": "midnight",
-      "confidence": "engine_self_consistent",
+      "anchor": "midnight_end",
+      "confidence": "drik_panchang",
       "display_name": "Monthly Shivaratri",
       "marathi_name": "मासिक शिवरात्री",
       "paksha": "krishna",
-      "tithi": 14,
-      "verified_against": "Engine output (midnight anchor); NOT yet Drik-verified"
+      "tithi": 29,
+      "verified_against": "Drik Panchang 2027 (13 published dates, Pune)"
     },
     "shukla_chaturdashi": {
       "anchor": "sunrise",
@@ -2898,7 +2914,7 @@
       "marathi_name": "विनायकी चतुर्थी",
       "paksha": "krishna",
       "tithi": 19,
-      "verified_against": "Engine output (sunrise anchor); corroborated by Drik-verified Sankashti dates"
+      "verified_against": "Engine output (sunrise anchor); NOT yet Drik-verified"
     }
   },
   "schema_version": 1,
