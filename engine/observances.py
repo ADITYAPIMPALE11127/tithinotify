@@ -1,10 +1,8 @@
 """
-Rule-based observances. STEP 16c-1b: Shivaratri anchor = midnight at
-END of civil day (00:00 of D+1), not start (00:00 of D).
+Rule-based observances. STEP 16c-2: Vinayaki fix — tithi 4 (Shukla
+Chaturthi), midday anchor. Adds a `midday_on_ist_date` helper.
 
-This is the night between D and D+1 — the "night of D" in Hindu
-reckoning. Shifts every Shivaratri date by -1 day vs the start-of-day
-anchor, matching the 13 published Drik 2027 dates.
+Also keeps the STEP 16c-1 Shivaratri fix (tithi 29, midnight_end).
 """
 from __future__ import annotations
 
@@ -20,6 +18,7 @@ from engine.swisseph_wrap import (
 )
 
 IST_OFFSET_HOURS = 5.5
+MIDDAY_HOUR = 12.0   # 12:00 IST as the midday anchor
 
 SHUKLA_PRATIPADA = 1
 SHUKLA_CHATURTHI = 4
@@ -42,6 +41,11 @@ EKADASHI_TITHIS = (SHUKLA_EKADASHI, KRISHNA_EKADASHI)
 
 def civil_date_to_jd_ist_midnight(date: dt.date) -> float:
     return jd_utc(date.year, date.month, date.day, -IST_OFFSET_HOURS)
+
+
+def civil_date_to_jd_ist_hour(date: dt.date, hour: float) -> float:
+    """JD UT for a given IST civil date + hour of day (0..24)."""
+    return jd_utc(date.year, date.month, date.day, hour - IST_OFFSET_HOURS)
 
 
 def jd_to_ist_date(jd_ut: float) -> dt.date:
@@ -82,9 +86,13 @@ def midnight_on_ist_date(date: dt.date) -> float:
 
 def midnight_end_of_ist_date(date: dt.date) -> float:
     """Midnight at the END of civil day `date` (00:00 IST of date+1).
-    This is the night between `date` and `date+1` — 'night of date' in
-    Hindu reckoning. Used as Shivaratri anchor."""
+    Used as Shivaratri anchor."""
     return civil_date_to_jd_ist_midnight(date + dt.timedelta(days=1))
+
+
+def midday_on_ist_date(date: dt.date) -> float:
+    """12:00 IST of civil day `date`. Used as Vinayaki anchor."""
+    return civil_date_to_jd_ist_hour(date, MIDDAY_HOUR)
 
 
 # ---------- tithi window helpers ----------
@@ -318,16 +326,10 @@ def _find_observance_in_month(
     return [ObservanceResult(best[0], best[2], best[1], fallback_rule_name, [])]
 
 
-# ---------- Shivaratri (STEP 16c-1b: END-of-day midnight anchor) ----------
+# ---------- Shivaratri (tithi 29, midnight_end) ----------
 
 def find_shivaratri(year: int, month: int, lat: float, lon: float) -> list:
-    """
-    Monthly Shivaratri: Krishna Chaturdashi (tithi 29) checked at the
-    midnight that ENDS the civil day (00:00 of D+1) — the night between
-    D and D+1 ('night of D' in Hindu reckoning).
-
-    This matches the 13 published Drik 2027 dates (5 Jan, 4 Feb, ...).
-    """
+    """Monthly Shivaratri: Krishna Chaturdashi (tithi 29) at END-of-day midnight."""
     results = _find_observance_in_month(
         year, month, lat, lon, SHIVARATRI,
         lambda dd: midnight_end_of_ist_date(dd),
@@ -337,17 +339,26 @@ def find_shivaratri(year: int, month: int, lat: float, lon: float) -> list:
     return results
 
 
-# ---------- Vinayaki / Purnima / Amavasya ----------
+# ---------- Vinayaki (STEP 16c-2: tithi 4 + midday anchor) ----------
 
 def find_vinayaki(year: int, month: int, lat: float, lon: float) -> list:
+    """
+    Monthly Vinayaki Chaturthi: Shukla Chaturthi (tithi 4) at MIDDAY
+    (12:00 IST).
+
+    STEP 16c-2: was tithi 19 (Krishna Chaturthi = Sankashti's tithi,
+    wrong) at sunrise. Fixed to tithi 4 at midday per the post-mortem.
+    """
     results = _find_observance_in_month(
-        year, month, lat, lon, KRISHNA_CHATURTHI,
-        lambda dd: sunrise_on_ist_date(dd, lat, lon),
+        year, month, lat, lon, SHUKLA_CHATURTHI,
+        lambda dd: midday_on_ist_date(dd),
         "OBSERVE_ON_VINAYAKI_END",
     )
     results.sort(key=lambda x: x.month_date)
     return results
 
+
+# ---------- Purnima / Amavasya ----------
 
 def find_purnima(year: int, month: int, lat: float, lon: float) -> list:
     results = _find_observance_in_month(

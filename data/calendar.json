@@ -631,51 +631,55 @@
         ],
         "vinayaki": [
           {
-            "date": "2027-01-25",
-            "rule": "OBSERVE_ON_VINAYAKI_END"
-          },
-          {
-            "date": "2027-02-24",
+            "date": "2027-01-11",
             "rule": "UNIQUE_QUALIFYING_DAY"
           },
           {
-            "date": "2027-03-26",
+            "date": "2027-02-10",
             "rule": "UNIQUE_QUALIFYING_DAY"
           },
           {
-            "date": "2027-04-24",
+            "date": "2027-03-12",
             "rule": "UNIQUE_QUALIFYING_DAY"
           },
           {
-            "date": "2027-05-24",
+            "date": "2027-04-10",
             "rule": "UNIQUE_QUALIFYING_DAY"
           },
           {
-            "date": "2027-06-23",
+            "date": "2027-05-09",
             "rule": "UNIQUE_QUALIFYING_DAY"
           },
           {
-            "date": "2027-07-22",
+            "date": "2027-06-08",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-07-07",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-08-05",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-09-04",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-10-03",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-11-02",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-12-01",
             "rule": "FIRST_QUALIFYING_DAY_WINS"
           },
           {
-            "date": "2027-08-21",
-            "rule": "UNIQUE_QUALIFYING_DAY"
-          },
-          {
-            "date": "2027-09-20",
-            "rule": "UNIQUE_QUALIFYING_DAY"
-          },
-          {
-            "date": "2027-10-19",
-            "rule": "UNIQUE_QUALIFYING_DAY"
-          },
-          {
-            "date": "2027-11-17",
-            "rule": "UNIQUE_QUALIFYING_DAY"
-          },
-          {
-            "date": "2027-12-17",
+            "date": "2027-12-31",
             "rule": "UNIQUE_QUALIFYING_DAY"
           }
         ]
@@ -1312,51 +1316,55 @@
         ],
         "vinayaki": [
           {
-            "date": "2027-01-25",
-            "rule": "OBSERVE_ON_VINAYAKI_END"
-          },
-          {
-            "date": "2027-02-24",
+            "date": "2027-01-11",
             "rule": "UNIQUE_QUALIFYING_DAY"
           },
           {
-            "date": "2027-03-26",
+            "date": "2027-02-10",
             "rule": "UNIQUE_QUALIFYING_DAY"
           },
           {
-            "date": "2027-04-24",
+            "date": "2027-03-12",
             "rule": "UNIQUE_QUALIFYING_DAY"
           },
           {
-            "date": "2027-05-24",
+            "date": "2027-04-10",
             "rule": "UNIQUE_QUALIFYING_DAY"
           },
           {
-            "date": "2027-06-23",
+            "date": "2027-05-09",
             "rule": "UNIQUE_QUALIFYING_DAY"
           },
           {
-            "date": "2027-07-22",
+            "date": "2027-06-08",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-07-07",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-08-05",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-09-04",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-10-03",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-11-02",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-12-01",
             "rule": "FIRST_QUALIFYING_DAY_WINS"
           },
           {
-            "date": "2027-08-21",
-            "rule": "UNIQUE_QUALIFYING_DAY"
-          },
-          {
-            "date": "2027-09-20",
-            "rule": "UNIQUE_QUALIFYING_DAY"
-          },
-          {
-            "date": "2027-10-19",
-            "rule": "UNIQUE_QUALIFYING_DAY"
-          },
-          {
-            "date": "2027-11-17",
-            "rule": "UNIQUE_QUALIFYING_DAY"
-          },
-          {
-            "date": "2027-12-17",
+            "date": "2027-12-31",
             "rule": "UNIQUE_QUALIFYING_DAY"
           }
         ]
@@ -1993,51 +2001,55 @@
         ],
         "vinayaki": [
           {
-            "date": "2027-01-25",
-            "rule": "OBSERVE_ON_VINAYAKI_END"
-          },
-          {
-            "date": "2027-02-24",
+            "date": "2027-01-11",
             "rule": "UNIQUE_QUALIFYING_DAY"
           },
           {
-            "date": "2027-03-26",
+            "date": "2027-02-10",
             "rule": "UNIQUE_QUALIFYING_DAY"
           },
           {
-            "date": "2027-04-24",
+            "date": "2027-03-12",
             "rule": "UNIQUE_QUALIFYING_DAY"
           },
           {
-            "date": "2027-05-24",
+            "date": "2027-04-10",
             "rule": "UNIQUE_QUALIFYING_DAY"
           },
           {
-            "date": "2027-06-23",
+            "date": "2027-05-09",
             "rule": "UNIQUE_QUALIFYING_DAY"
           },
           {
-            "date": "2027-07-22",
+            "date": "2027-06-08",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-07-07",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-08-05",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-09-04",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-10-03",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-11-02",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-12-01",
             "rule": "FIRST_QUALIFYING_DAY_WINS"
           },
           {
-            "date": "2027-08-21",
-            "rule": "UNIQUE_QUALIFYING_DAY"
-          },
-          {
-            "date": "2027-09-20",
-            "rule": "UNIQUE_QUALIFYING_DAY"
-          },
-          {
-            "date": "2027-10-19",
-            "rule": "UNIQUE_QUALIFYING_DAY"
-          },
-          {
-            "date": "2027-11-17",
-            "rule": "UNIQUE_QUALIFYING_DAY"
-          },
-          {
-            "date": "2027-12-17",
+            "date": "2027-12-31",
             "rule": "UNIQUE_QUALIFYING_DAY"
           }
         ]
@@ -2674,51 +2686,55 @@
         ],
         "vinayaki": [
           {
-            "date": "2027-01-25",
-            "rule": "OBSERVE_ON_VINAYAKI_END"
-          },
-          {
-            "date": "2027-02-24",
+            "date": "2027-01-11",
             "rule": "UNIQUE_QUALIFYING_DAY"
           },
           {
-            "date": "2027-03-26",
+            "date": "2027-02-10",
             "rule": "UNIQUE_QUALIFYING_DAY"
           },
           {
-            "date": "2027-04-24",
+            "date": "2027-03-12",
             "rule": "UNIQUE_QUALIFYING_DAY"
           },
           {
-            "date": "2027-05-24",
+            "date": "2027-04-10",
             "rule": "UNIQUE_QUALIFYING_DAY"
           },
           {
-            "date": "2027-06-23",
+            "date": "2027-05-09",
             "rule": "UNIQUE_QUALIFYING_DAY"
           },
           {
-            "date": "2027-07-22",
+            "date": "2027-06-08",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-07-07",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-08-05",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-09-04",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-10-03",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-11-02",
+            "rule": "UNIQUE_QUALIFYING_DAY"
+          },
+          {
+            "date": "2027-12-01",
             "rule": "FIRST_QUALIFYING_DAY_WINS"
           },
           {
-            "date": "2027-08-21",
-            "rule": "UNIQUE_QUALIFYING_DAY"
-          },
-          {
-            "date": "2027-09-20",
-            "rule": "UNIQUE_QUALIFYING_DAY"
-          },
-          {
-            "date": "2027-10-19",
-            "rule": "UNIQUE_QUALIFYING_DAY"
-          },
-          {
-            "date": "2027-11-17",
-            "rule": "UNIQUE_QUALIFYING_DAY"
-          },
-          {
-            "date": "2027-12-17",
+            "date": "2027-12-31",
             "rule": "UNIQUE_QUALIFYING_DAY"
           }
         ]
@@ -2908,13 +2924,13 @@
       "verified_against": "Engine output (sunrise anchor); NOT yet Drik-verified"
     },
     "vinayaki": {
-      "anchor": "sunrise",
-      "confidence": "engine_self_consistent",
+      "anchor": "midday",
+      "confidence": "kalnirnay",
       "display_name": "Vinayaki Chaturthi",
       "marathi_name": "विनायकी चतुर्थी",
-      "paksha": "krishna",
-      "tithi": 19,
-      "verified_against": "Engine output (sunrise anchor); NOT yet Drik-verified"
+      "paksha": "shukla",
+      "tithi": 4,
+      "verified_against": "Madhyahna-vyapini rule; NDTV/Lokmat 2027 list (13 dates incl. Dec 1 + Dec 31)"
     }
   },
   "schema_version": 1,

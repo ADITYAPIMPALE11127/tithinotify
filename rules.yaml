@@ -115,22 +115,22 @@ observances:
   vinayaki:
     display_name: "Vinayaki Chaturthi"
     marathi_name: "विनायकी चतुर्थी"
-    tithi: 19
-    paksha: krishna
-    anchor: sunrise
+    tithi: 4
+    paksha: shukla
+    anchor: midday
     occurrences: monthly
-    confidence: engine_self_consistent
-    verified_against: "Engine output (sunrise anchor); NOT yet Drik-verified"
+    confidence: kalnirnay
+    verified_against: "Madhyahna-vyapini rule; NDTV/Lokmat 2027 list (13 dates incl. Dec 1 + Dec 31)"
     edge_rules:
       - UNIQUE_QUALIFYING_DAY
       - FIRST_QUALIFYING_DAY_WINS
       - OBSERVE_ON_VINAYAKI_END
     divergence_notes: |
-      KNOWN BUG (STEP 16c-2 pending): tithi 19 is Sankashti's Krishna
-      Chaturthi, NOT Vinayaki. Vinayaki should be Shukla Chaturthi
-      (tithi 4) with a midday anchor. Current output (25 Jan etc.)
-      is wrong — will be fixed in STEP 16c-2.
-      Do NOT share app with users until this is fixed.
+      STEP 16c-2 fix: tithi 19 (Krishna Chaturthi = Sankashti) -> 4
+      (Shukla Chaturthi), anchor sunrise -> midday (12:00 IST).
+      Traditional rule: Vinayaka Chaturthi must be madhyahna-vyapini
+      (tithi prevailing at midday). Some calendars use sunrise anchor
+      and may differ by 1 day near boundaries.
 
   purnima:
     display_name: "Purnima"
